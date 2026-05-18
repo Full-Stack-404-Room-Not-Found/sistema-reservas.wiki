@@ -1,1 +1,1 @@
-[Acceso a la documentación del caso de uso "Gestión de Habitaciones (Admin)"](https://docs.google.com/document/d/1tYfWOBbjYVlakHTnM72xUy32etkysgnskuehTCaXg1U/edit?usp=sharing)
+[Acceso a la documentación casos de uso](https://docs.google.com/document/d/1tYfWOBbjYVlakHTnM72xUy32etkysgnskuehTCaXg1U/edit?usp=sharing)
