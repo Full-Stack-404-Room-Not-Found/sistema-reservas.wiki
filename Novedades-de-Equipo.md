@@ -18,6 +18,11 @@ Realizamos una reunión para definir las tareas para la segunda entrega de la ev
 
 Además, se estableció la metodología de organización del equipo, definiendo la distribución de responsabilidades y la forma de trabajo colaborativa. Finalmente, se comenzó con la asignación de tareas entre los integrantes para dar inicio al desarrollo del proyecto. 
 
+ **17/05/2026:** Integración de Maqueta estática
+
+Realizamos una reunión para ajustar la integración de la maqueta estática del sitio, ésto implicó la unión de las ramas en las que cada uno trabajo a la rama de desarrollo para posteriormente ser unificada con la rama main. Se trabajó principalmente en la estructura HTML y se pulieron algunos estilos.
+
+
 ### Acceso al tablero de Jira
 
 [Acceder al tablero de Jira](https://fernandomoyano21.atlassian.net/jira/software/projects/UG404/boards/73/backlog?cloudId=a38fbd63-d920-4d16-9c1d-3b45405cd576&selectedIssue=UG404-24&visitedUserSeg=true)
