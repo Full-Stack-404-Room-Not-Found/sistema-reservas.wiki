@@ -18,7 +18,7 @@ Realizamos una reunión para definir las tareas para la segunda entrega de la ev
 
 Además, se estableció la metodología de organización del equipo, definiendo la distribución de responsabilidades y la forma de trabajo colaborativa. Finalmente, se comenzó con la asignación de tareas entre los integrantes para dar inicio al desarrollo del proyecto. 
 
- **17/05/2026:** Integración de Maqueta estática
+* **17/05/2026:** Integración de Maqueta estática
 
 Realizamos una reunión para ajustar la integración de la maqueta estática del sitio, ésto implicó la unión de las ramas en las que cada uno trabajo a la rama de desarrollo para posteriormente ser unificada con la rama main. Se trabajó principalmente en la estructura HTML y se pulieron algunos estilos.
 
