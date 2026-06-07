@@ -28,7 +28,7 @@ Realizamos una reunión para definir las tareas para la tercera entrega de la ev
 
 También se revisaron las correcciones identificadas en la Evidencia 2. Durante el encuentro se analizaron los puntos pendientes y se estableció una distribución de tareas entre los integrantes con el objetivo de implementar los ajustes necesarios y dar seguimiento a las mejoras propuestas.
 
-* **07/06/2026:** Definición y asignación de tareas Sprint 2
+* **07/06/2026:** Integración de tareas en Maqueta
 
 Realizamos una reunión para integrar las tareas correspondientes a la Evidencia 3. Durante el desarrollo se trabajó en la implementación de la maqueta utilizando HTML5, CSS3 y Bootstrap, siguiendo los requerimientos técnicos establecidos. También se desarrolló el flujo completo de los casos de uso del sistema, se definieron sus especificaciones (actores, precondiciones y flujos principales y alternativos) y se redactaron las historias de usuario asociadas para completar la entrega.
 
