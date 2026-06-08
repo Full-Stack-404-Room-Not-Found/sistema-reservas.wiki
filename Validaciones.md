@@ -1,0 +1,1 @@
+[📄 Ver documento de validaciones W3C Y Lighthouse ](https://docs.google.com/document/d/1RScdp2KsfBhyeS7_J3wu_FfSwgpAsSvRjT6O_QllPqk/edit?usp=sharing)
