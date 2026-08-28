@@ -36,3 +36,29 @@ Realizamos una reunión para integrar las tareas correspondientes a la Evidencia
 ### Acceso al tablero de Jira
 
 [Acceder al tablero de Jira](https://fernandomoyano21.atlassian.net/jira/software/projects/UG404/boards/73/backlog?cloudId=a38fbd63-d920-4d16-9c1d-3b45405cd576&selectedIssue=UG404-24&visitedUserSeg=true)
+
+- **23/08/2026:** Reunion y organización del proyecto - Frontend dinámico
+
+Definición de la tecnología: En una primera reunión nos juntamos para definir qué versión y configuración de Angular íbamos a utilizar. Para ello, analizamos las consignas del proyecto e intentamos identificar los diferentes puntos que debíamos desarrollar y las tecnologías necesarias para llevarlos a cabo.
+
+- **24/08/2026:** Distribución de tareas: 
+
+Nos organizamos para definir qué tarea realizaría cada integrante del equipo. El objetivo fue distribuir las actividades de manera que todos los integrantes tuvieran responsabilidades concretas y pudieran avanzar en diferentes partes del proyecto simultáneamente.
+
+Conflictos con versión de Angular: Durante la configuración del proyecto surgió un inconveniente, ya que tres integrantes del equipo no pudieron instalar o trabajar correctamente con la última versión de Angular que habíamos seleccionado inicialmente.
+
+La situación fue comunicada al grupo y, luego de analizar el problema, se tomó la decisión de utilizar Angular 22 como versión común para el desarrollo. De esta manera, todos los integrantes pudieron trabajar con el mismo entorno y evitar problemas de compatibilidad.
+
+- **26/08/2026:** Diseño del modelado de datos
+
+Nos comunicamos para definir cómo íbamos a desarrollar el diagrama entidad-relación (DER) del sistema. Analizamos los requerimientos planteados para el proyecto y realizamos comentarios y propuestas teniendo en cuenta tanto las necesidades actuales del sistema como posibles requerimientos futuros.
+
+Esta instancia nos permitió comenzar a definir las entidades, sus relaciones y la estructura que tendrá la base de datos.
+
+
+- **30/08/2026:** Integración y version final - Frontend
+
+Realizamos la integración de los aportes de todos los integrantes del equipo en la carpeta frontend del proyecto. Verificamos el correcto funcionamiento de la aplicación y revisamos los últimos detalles solicitados como parte de la Evidencia 4.
+
+Subimos requerimientos solicitados sobre el modelado de datos, trabajando sobre el Modelo Entidad-Relación (MER) y el Modelo Relacional (MR).
+
