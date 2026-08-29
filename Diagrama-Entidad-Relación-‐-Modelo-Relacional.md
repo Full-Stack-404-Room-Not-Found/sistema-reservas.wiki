@@ -1,1 +1,1 @@
-[DER - MD](https://docs.google.com/document/d/1SfAu87CJyffahsQYfYvN8C0sZeQELMD2ElHiGLAouPE/edit?usp=sharing)
+[DER - MR](https://docs.google.com/document/d/1SfAu87CJyffahsQYfYvN8C0sZeQELMD2ElHiGLAouPE/edit?usp=sharing)
