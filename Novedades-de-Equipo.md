@@ -41,7 +41,7 @@ Realizamos una reunión para integrar las tareas correspondientes a la Evidencia
 
 Definición de la tecnología: En una primera reunión nos juntamos para definir qué versión y configuración de Angular íbamos a utilizar. Para ello, analizamos las consignas del proyecto e intentamos identificar los diferentes puntos que debíamos desarrollar y las tecnologías necesarias para llevarlos a cabo.
 
-- **24/08/2026:** Distribución de tareas: 
+- **24/08/2026:** Distribución de tareas:
 
 Nos organizamos para definir qué tarea realizaría cada integrante del equipo. El objetivo fue distribuir las actividades de manera que todos los integrantes tuvieran responsabilidades concretas y pudieran avanzar en diferentes partes del proyecto simultáneamente.
 
@@ -55,10 +55,10 @@ Nos comunicamos para definir cómo íbamos a desarrollar el diagrama entidad-rel
 
 Esta instancia nos permitió comenzar a definir las entidades, sus relaciones y la estructura que tendrá la base de datos.
 
-
 - **30/08/2026:** Integración y version final - Frontend
 
 Realizamos la integración de los aportes de todos los integrantes del equipo en la carpeta frontend del proyecto. Verificamos el correcto funcionamiento de la aplicación y revisamos los últimos detalles solicitados como parte de la Evidencia 4.
 
 Subimos requerimientos solicitados sobre el modelado de datos, trabajando sobre el Modelo Entidad-Relación (MER) y el Modelo Relacional (MR).
 
+![Diagrama de rutas](Diagrama%20de%20rutas%20de%20la%20apliacion/diagrama.jpeg)
