@@ -62,3 +62,9 @@ Realizamos la integración de los aportes de todos los integrantes del equipo en
 
 Subimos requerimientos solicitados sobre el modelado de datos, trabajando sobre el Modelo Entidad-Relación (MER) y el Modelo Relacional (MR).
 
+- **20/09/2026:** Implementación de Servicios HTTP y Gestión de Estado Reactivo en Angular
+
+Evolución de la SPA hacia una aplicación dinámica mediante HttpClient y observables para consumir APIs REST (json-server), integrando la lógica funcional del dashboard de administración y la solicitud de reservas
+
+Se modeló en BPMN el flujo de proceso de negocio completo para representar gráficamente la secuencia de actividades, actores y decisiones del sistema. El diagrama abarca el ciclo de vida de la solicitud de reserva realizada por el cliente, definiendo la recepción de los datos, las validaciones correspondientes, las decisionales y los posibles resultados finales del proceso.
+
