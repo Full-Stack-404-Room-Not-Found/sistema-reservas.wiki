@@ -1,0 +1,1 @@
+[Declaracion de uso de AI](https://docs.google.com/document/d/1DR8CqZKaSRmHwDaUmW2y-b7-4gJ-NWfl/edit?usp=sharing&ouid=106519673020378409410&rtpof=true&sd=true)
