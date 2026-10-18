@@ -1,10 +1,10 @@
 #  Diagrama BPMN
 
 
-[Acceso al documento](https://drive.google.com/file/d/1Q1dXaU2LA7K97VMnAEh9tJ-7-tKjNC0N/view?usp=sharing)
+[Acceso al documento](https://drive.google.com/file/d/1ChaGF2TEQbqoR_bLpXoVmnH2-ipYVyM9/view?usp=sharing)
 
-[Acceso al Diagrama](https://drive.google.com/file/d/1nQMilRtvGzFm3I4y7cQnESPgimjNtOqJ/view?usp=sharing)
+[Acceso al Diagrama](https://drive.google.com/file/d/1hRjDW19o_2qv9or-6Ek7OK8QGfsFF56U/view?usp=sharing)
 
-[Acceso al Diagrama desde la página de Miro](https://miro.com/welcomeonboard/ZUs1UUdTQ1pLbWE2V1AxNlhJSTF0MnBDeDNOOGxzeFQ1NWZUdzl1SENWRzh0V1M5Y0NGSVhBZHpuYzFORDV2aDdTUU9pZUthaFNvVk9PUENwRUlzd2lEVktQaE9sWmh1VzVMSlMrMG54NmVFcGdrNXo2L3pKWTlOV1pNUXEyaHV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=687974185701)
+[Acceso al Diagrama desde la página de Miro](https://miro.com/app/board/uXjVHkkD7FE=/?share_link_id=136252314871)
 
 
